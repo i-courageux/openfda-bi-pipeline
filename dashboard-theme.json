@@ -1,0 +1,20 @@
+{
+  "name": "FDA Dark Dashboard",
+  "dataColors": [
+    "#C77DFF", "#FF4D6D", "#FFC857", "#2EC4B6", "#7B61FF", "#5C7CFA"
+  ],
+  "background": "#0A0F1C",
+  "foreground": "#E8EAED",
+  "tableAccent": "#7B61FF",
+  "good": "#2EC4B6",
+  "bad": "#FF4D6D",
+  "neutral": "#FFC857",
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [{"color": {"solid": {"color": "#0F1626"}}, "transparency": 0}],
+        "border": [{"show": true, "color": {"solid": {"color": "#1E2A3F"}}, "radius": 12}]
+      }
+    }
+  }
+}
